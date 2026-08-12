@@ -1,0 +1,17 @@
+# 1) In Google Colab: Runtime -> Change runtime type -> GPU
+
+!git clone YOUR_REPO_URL
+%cd vlm-lora-project
+!pip install -r requirements.txt
+
+# 2) Quick smoke test
+!MAX_STEPS=20 python train.py
+
+# 3) If the smoke test works, run a longer experiment
+!MAX_STEPS=100 python train.py
+
+# 4) Evaluate
+!N=30 python eval.py
+
+# 5) Launch demo
+!python app.py

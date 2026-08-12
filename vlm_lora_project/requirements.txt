@@ -1,0 +1,10 @@
+torch
+transformers>=5.12,<5.15
+datasets>=4.0
+trl>=1.9,<1.10
+peft>=0.20,<0.21
+accelerate>=1.7
+bitsandbytes
+gradio>=5.30
+pillow
+huggingface_hub
